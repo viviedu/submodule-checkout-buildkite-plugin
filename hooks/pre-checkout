@@ -3,4 +3,6 @@ set -euo pipefail
 
 echo "--- adding github keys to known_hosts"
 
+# Agent v4 no longer creates ~/.ssh, so it can be missing on a new instance.
+mkdir -p -m 700 ~/.ssh
 ssh-keyscan github.com >> ~/.ssh/known_hosts
