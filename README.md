@@ -12,7 +12,7 @@ Given the submodule arguments supplied are just used inline for a checkout comma
 steps:
   - label: "My pipeline step"
     plugins:
-      - https://github.com/viviedu/submodule-checkout-buildkite-plugin.git#1.0.0:
+      - https://github.com/viviedu/submodule-checkout-buildkite-plugin.git#1.1.0:
           checkouts:
             - git submodule update --init my-submodule
             - git -C my-submodule submodule update --init my-nested-submodule
